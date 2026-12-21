@@ -44,3 +44,7 @@ Windows 10/11 64-bit and WebView2 Runtime.
 Saved credentials stay on the local device. Passwords, cookies, and private class links are excluded from this repository and diagnostic reports.
 
 [Microsoft WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
+
+## License
+
+Free for personal, non-commercial use. Please share the official release page. [Read the license](LICENSE.md).
