@@ -1,50 +1,72 @@
-![Vadana Onliner](assets/banner.svg)
+![Vadana Onliner 2.0 for Windows](assets/banner.svg)
 
-**[راهنمای فارسی](README.fa.md) · English**
+<p align="center">
+  <a href="README.fa.md"><b>راهنمای فارسی</b></a>　·　
+  <a href="https://github.com/iArvin0/Vadana-Onliner/releases"><b>Releases</b></a>　·　
+  <a href="https://github.com/iArvin0/Vadana-Onliner/issues">Report an issue</a>
+</p>
 
-Pick today's Vadana 53 classes and have Windows open each meeting at its scheduled start. Your selections reset daily.
+**Vadana Onliner** is an independent Windows app for students using Vadana. Scan your timetable, turn on **Auto-join** for today’s classes, and keep the app in the system tray. At class time it opens the selected meeting and manages the scheduled exit.
 
-## Install and schedule your first class
+<p align="center"><b>498 campuses</b>　 /　 <b>59 numbered servers</b>　 /　 <b>Persian &amp; English</b></p>
 
-Open **[Releases](https://github.com/iArvin0/Vadana-Onliner/releases)** and find the version marked **Latest**. Under **Assets**, choose **Setup.exe** for installation or **Portable.zip** to run without installing.
+![Today’s classes in dark mode with sample data](assets/app-en.png)
 
-1. Install [Adobe Connect for Windows](https://helpx.adobe.com/adobe-connect/connect-downloads-updates.html) separately for desktop meetings.
-2. Run Setup.exe or extract the entire portable ZIP and launch VadanaOnliner.exe.
-3. Sign in to Vadana, scan today's schedule and check the start and end times.
-4. Tick the classes you want. Keep the app running in the tray and your PC awake and online.
+## Install or update
 
-## Today's schedule
+Open **[Releases](https://github.com/iArvin0/Vadana-Onliner/releases)** and expand **Assets** under **Latest**.
 
-![English dashboard with sample classes](assets/app-en.png)
+| Choose | What to do |
+| --- | --- |
+| **Setup.exe** · Recommended | Quit the running app from the tray, then run the installer. |
+| **Portable.zip** | Extract the entire archive and launch **VadanaOnliner.exe** from that folder. |
+| **Already installed?** | Open **About & Updates → Check for updates** after your meeting ends. |
 
-If the app cannot confirm the connection, check the meeting window. Opening Adobe Connect alone does not guarantee attendance credit.
+Requires Windows 10 or 11 (x64), .NET Framework 4.8 and [Microsoft WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). No browser extension is required.
 
-## Features
+## Connect your campus
 
-- Shows today’s classes at a glance
-- One-click daily attendance
-- Automatic Vadana login and scheduled joining
-- Opens Adobe Connect desktop automatically
-- Retries connection when the network or host is late
-- Closes the matching Adobe meeting window when class ends
-- Persian and English interface
-- Light, dark, and Windows themes
-- Local diagnostics and update checks
+1. On **Today**, click the server name next to **Sign in & scan**.
+2. Search by campus, province or server number. Alternatively, choose **Direct link**, paste your numbered Vadana URL and review the destination.
+3. Sign in on the university page. After the scan, check the session times and enable **Auto-join** for each class you want today.
 
-## Adobe Connect
+| Find your campus | Use a direct link |
+| :---: | :---: |
+| ![Searching campuses by province](assets/campus.png) | ![Previewing the server and term](assets/direct.png) |
 
-Install Adobe Connect from the official Adobe website before selecting desktop mode. Vadana Onliner does not include or redistribute Adobe Connect. After installation, restart the app and choose Adobe Connect desktop in Settings.
+The directory uses [Vadana Map](https://vadamap.ec.iau.ir/#/) for term **4051**. Campuses can share a server. Sign-in profiles, schedules and diagnostics are separated by server. Only the active server runs auto-join. To use another term, paste its official URL, for example `https://vadana02.ec.iau.ir/4051`, with the correct term number. Electronic campus and national courses open through separate external links.
 
-## Requirements
+## During class
 
-Windows 10/11 64-bit and WebView2 Runtime.
+<img align="right" src="assets/tray-en.png" width="225" alt="System tray shortcuts">
 
-## Privacy
+- **Auto** prefers the installed [Adobe Connect desktop app](https://helpx.adobe.com/adobe-connect/connect-downloads-updates.html). Install it separately for desktop meetings.
+- **Web** uses the built-in browser when the room supports it.
+- **Settings** lets you adjust the retry interval, mute audio, minimize meetings and back up preferences without credentials.
+- Keep Windows awake and online. Click the tray icon for the countdown and shortcuts. Turn off Auto-join to stop a managed session.
 
-Saved credentials stay on the local device. Passwords, cookies, and private class links are excluded from this repository and diagnostic reports.
+<br clear="all">
 
-[Microsoft WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
+> Selections reset daily using Tehran time. Connection duration is an estimate. Only your university can confirm attendance.
 
-## License
+## Troubleshooting
 
-Free for personal, non-commercial use. Please share the official release page. [Read the license](LICENSE.md).
+<details>
+<summary><b>My class does not open</b></summary>
+
+Run **Activity → Run checks** to check the selected portal, GitHub connectivity and Adobe installation. Confirm the server and term, sign in again and rescan. If the room requires the desktop app, choose it in Settings.
+
+</details>
+
+<details>
+<summary><b>How do I share a diagnostic report?</b></summary>
+
+Open **Activity → Support report → Latest issue**. Review the preview, copy only the relevant lines and open a [GitHub issue](https://github.com/iArvin0/Vadana-Onliner/issues). Reports are not sent automatically. Never post your student ID, password, cookies or private meeting links.
+
+</details>
+
+## Privacy and license
+
+Use saved sign-in only on your own PC. WebView2 manages saved credentials locally. This public repository distributes the app and documentation. The application source is private.
+
+Free for personal, non-commercial use under the [license](LICENSE.md). [Vazirmatn font license](OFL-Vazirmatn.txt).
