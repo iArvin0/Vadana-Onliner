@@ -1,4 +1,4 @@
-![Vadana Onliner 2.0 for Windows](assets/banner.svg)
+![Vadana Onliner 2.1 for Windows](assets/banner.svg)
 
 <p align="center">
   <a href="README.fa.md"><b>راهنمای فارسی</b></a>　·　
@@ -11,6 +11,17 @@
 <p align="center"><b>498 campuses</b>　 /　 <b>59 numbered servers</b>　 /　 <b>Persian &amp; English</b></p>
 
 ![Today’s classes in dark mode with sample data](assets/app-en.png)
+
+## New in 2.1
+
+![Mini Mode with sample classes](assets/mini-en.png)
+
+Choose **Mini** on Today to see the next class and toggle Auto-join. **Expand** restores the previous window size.
+
+- **Daily scan** checks for new or rescheduled classes while the app is running. Enable saved sign-in and scan once first. Review your selections after time changes. If courses appear to be missing, the previous schedule stays in place until you scan manually.
+- **Reminders** appear 5, 10 or 15 minutes before selected classes. Use the alert to view the class or open its course page.
+- **Keep awake** optionally prevents automatic sleep during a managed session. It cannot wake a sleeping PC.
+- **About & Updates** shows release notes before installation.
 
 ## Install or update
 
