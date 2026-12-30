@@ -1,83 +1,119 @@
-![Vadana Onliner 2.1 for Windows](assets/banner.svg)
+![Vadana Onliner 3.0](assets/banner.svg)
 
 <p align="center">
   <a href="README.fa.md"><b>راهنمای فارسی</b></a>　·　
-  <a href="https://github.com/iArvin0/Vadana-Onliner/releases"><b>Releases</b></a>　·　
-  <a href="https://github.com/iArvin0/Vadana-Onliner/issues">Report an issue</a>
+  <a href="https://github.com/iArvin0/Vadana-Onliner/releases"><b>Get the latest release</b></a>　·　
+  <a href="https://github.com/iArvin0/Vadana-Onliner/issues">Support</a>　·　
+  <a href="LICENSE.md">License</a>
 </p>
 
-**Vadana Onliner** is an independent Windows app for students using Vadana. Scan your timetable, turn on **Auto-join** for today’s classes, and keep the app in the system tray. At class time it opens the selected meeting and manages the scheduled exit.
 
-<p align="center"><b>498 campuses</b>　 /　 <b>59 numbered servers</b>　 /　 <b>Persian &amp; English</b></p>
 
-![Today’s classes in dark mode with sample data](assets/app-en.png)
+**Vadana Onliner** is an independent Windows app for students using Vadana. Scan your timetable, choose today’s classes and leave the app running in the system tray. It attempts to open each selected meeting on schedule and closes the window it manages at the end.
 
-## New in 2.1
+<p align="center"><b>Windows 10 &amp; 11</b>　·　 Persian &amp; English　·　 Solar Hijri calendar　·　 No browser extension</p>
 
-![Mini Mode with sample classes](assets/mini-en.png)
+## From install to your first class
 
-Choose **Mini** on Today to see the next class and toggle Auto-join. **Expand** restores the previous window size.
-
-- **Daily scan** checks for new or rescheduled classes while the app is running. Enable saved sign-in and scan once first. Review your selections after time changes. If courses appear to be missing, the previous schedule stays in place until you scan manually.
-- **Reminders** appear 5, 10 or 15 minutes before selected classes. Use the alert to view the class or open its course page.
-- **Keep awake** optionally prevents automatic sleep during a managed session. It cannot wake a sleeping PC.
-- **About & Updates** shows release notes before installation.
-
-## Install or update
-
-Open **[Releases](https://github.com/iArvin0/Vadana-Onliner/releases)** and expand **Assets** under **Latest**.
+1. Open [Releases](https://github.com/iArvin0/Vadana-Onliner/releases), find **Latest** and expand **Assets**.
 
 | Choose | What to do |
 | --- | --- |
-| **Setup.exe** · Recommended | Quit the running app from the tray, then run the installer. |
-| **Portable.zip** | Extract the entire archive and launch **VadanaOnliner.exe** from that folder. |
-| **Already installed?** | Open **About & Updates → Check for updates** after your meeting ends. |
+| **Setup.exe** · Recommended | Run the installer, then open Vadana Onliner from Start. |
+| **Portable.zip** | Extract the entire archive and run **VadanaOnliner.exe** from that folder. |
+| **Upgrading?** | After class, open **About & Updates** and check for updates. Quit from the tray before installing manually. |
 
-Requires Windows 10 or 11 (x64), .NET Framework 4.8 and [Microsoft WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). No browser extension is required.
+2. On **Today**, click the server name. Search for your campus or use **Direct link**. Verify the host and term before signing in.
+3. Select **Sign in & scan**. Sign in only on the university website. Compare the imported classes with your official timetable.
+4. Enable **Auto-join** for today’s classes. Open **Today’s checklist** to review planned entry and exit times, check connectivity and test notifications.
 
-## Connect your campus
+> **Selections reset at midnight in Tehran.** Keep your PC awake, online and running the app. Check attendance with your institution. Opening a meeting does not guarantee credit.
 
-1. On **Today**, click the server name next to **Sign in & scan**.
-2. Search by campus, province or server number. Alternatively, choose **Direct link**, paste your numbered Vadana URL and review the destination.
-3. Sign in on the university page. After the scan, check the session times and enable **Auto-join** for each class you want today.
+![Today with sample courses](assets/app-en.png)
 
-| Find your campus | Use a direct link |
-| :---: | :---: |
-| ![Searching campuses by province](assets/campus.png) | ![Previewing the server and term](assets/direct.png) |
+## Requirements and Adobe Connect
 
-The directory uses [Vadana Map](https://vadamap.ec.iau.ir/#/) for term **4051**. Campuses can share a server. Sign-in profiles, schedules and diagnostics are separated by server. Only the active server runs auto-join. To use another term, paste its official URL, for example `https://vadana02.ec.iau.ir/4051`, with the correct term number. Electronic campus and national courses open through separate external links.
+Use 64-bit Windows with .NET Framework 4.8 and [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). For desktop meetings, [install Adobe Connect from Adobe](https://helpx.adobe.com/adobe-connect/connect-downloads-updates.html). **Auto** prefers the installed app. Choose **Web** for rooms that support browser entry.
 
-## During class
+## What’s new in version 3
 
-<img align="right" src="assets/tray-en.png" width="225" alt="System tray shortcuts">
+| Where | What you can do |
+| --- | --- |
+| Today | Focus on the current or next class. Pin Mini Mode above other windows. |
+| Schedule | Search by course, weekday or time. Set an entry delay, early exit and audio preference per course. |
+| Calendar & export | Print the week to PDF, open one event in Google Calendar or export 1–20 weeks as an ICS file. |
+| Settings | Enable daily scans, the desktop widget, 5/10/15-minute reminders and sleep prevention during meetings. |
+| Activity | Review recent sessions, estimated connection time and errors. Optionally check portal response time every 90 seconds. |
 
-- **Auto** prefers the installed [Adobe Connect desktop app](https://helpx.adobe.com/adobe-connect/connect-downloads-updates.html). Install it separately for desktop meetings.
-- **Web** uses the built-in browser when the room supports it.
-- **Settings** lets you adjust the retry interval, mute audio, minimize meetings and back up preferences without credentials.
-- Keep Windows awake and online. Click the tray icon for the countdown and shortcuts. Turn off Auto-join to stop a managed session.
+## Explore the app
 
-<br clear="all">
+Expand a section to see the interface with sample data.
 
-> Selections reset daily using Tehran time. Connection duration is an estimate. Only your university can confirm attendance.
+<details>
+<summary><b>Quick start and privacy</b></summary>
+
+![Quick start and privacy](assets/welcome-en.png)
+
+</details>
+
+<details>
+<summary><b>Today’s checklist</b></summary>
+
+![Today’s checklist](assets/check-en.png)
+
+</details>
+
+<details>
+<summary><b>Search and course settings</b></summary>
+
+![Search and course settings](assets/schedule-en.png)
+
+</details>
+
+<details>
+<summary><b>Solar Hijri calendar</b></summary>
+
+![Solar Hijri calendar](assets/month-en.png)
+
+</details>
+
+<details>
+<summary><b>Focus Mode</b></summary>
+
+![Focus Mode](assets/focus-en.png)
+
+</details>
+
+<details>
+<summary><b>Mini Mode, desktop widget and tray</b></summary>
+
+<p align="center"><img src="assets/mini-en.png" width="50%" alt="Mini Mode"> <img src="assets/tray-en.png" width="33%" alt="Tray"></p>
+<p align="center"><img src="assets/widget-en.png" width="42%" alt="Widget"></p>
+
+</details>
+
+<details>
+<summary><b>Campus search and direct links</b></summary>
+
+The [Vadana Map](https://vadamap.ec.iau.ir/#/) directory covers term 4051. Paste the official university link to select another term. Only the active server runs auto-join.
+
+<img src="assets/campus.png" width="49%" alt="Campus search"> <img src="assets/direct.png" width="49%" alt="Direct link">
+
+</details>
 
 ## Troubleshooting
 
-<details>
-<summary><b>My class does not open</b></summary>
+| Symptom | Try this |
+| --- | --- |
+| Courses are missing | Clear dashboard filters and rescan. Restore the previous timetable in Settings if needed, then reselect today’s sessions. |
+| A class won’t open | Run checks in Activity. Sign in again if the session expired. For manual entry, use **Open Vadana in browser** from the tray. |
+| Windows restarted | Enable **Launch on sign-in**. Recovery depends on signing into Windows, a valid university session and time remaining in the selected class. |
+| The timetable changed | After the first scan, enable saved sign-in and daily scans. Reselect rescheduled classes. The calendar may include holidays or canceled sessions. |
 
-Run **Activity → Run checks** to check the selected portal, GitHub connectivity and Adobe installation. Confirm the server and term, sign in again and rescan. If the room requires the desktop app, choose it in Settings.
+## Privacy and support
 
-</details>
+- Turn off saved sign-in on shared computers. WebView2 manages sign-in in a local profile. Schedules and diagnostic logs stay on your device. Clear the account and history in Settings before uninstalling.
+- **Activity → Support report** previews warning and error counts before sharing with GitHub. You submit the final [issue](https://github.com/iArvin0/Vadana-Onliner/issues). Your username and text will be public. Never include passwords, student IDs or private class links.
+- The installer is unsigned. Use the official release page and compare the SHA-256 digest against the value displayed next to the asset.
 
-<details>
-<summary><b>How do I share a diagnostic report?</b></summary>
-
-Open **Activity → Support report → Latest issue**. Review the preview, copy only the relevant lines and open a [GitHub issue](https://github.com/iArvin0/Vadana-Onliner/issues). Reports are not sent automatically. Never post your student ID, password, cookies or private meeting links.
-
-</details>
-
-## Privacy and license
-
-Use saved sign-in only on your own PC. WebView2 manages saved credentials locally. This public repository distributes the app and documentation. The application source is private.
-
-Free for personal, non-commercial use under the [license](LICENSE.md). [Vazirmatn font license](OFL-Vazirmatn.txt).
+Free for personal, non-commercial use under the [application license](LICENSE.md). [Vazirmatn font license](OFL-Vazirmatn.txt) · This public repository hosts distribution materials and documentation. The application source is private.

@@ -1,3 +1,4 @@
-Vadana Onliner 2.1.0
+Vadana Onliner 3.0.0
 
-This repository contains distribution files only. Source code is maintained separately in a private repository.
+Windows x64 | Setup.exe and Portable.zip are available in GitHub Releases.
+This repository contains distribution materials only. Application source remains private.
